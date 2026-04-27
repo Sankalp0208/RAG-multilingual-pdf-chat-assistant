@@ -1,0 +1,13 @@
+langchain
+langchain-community
+chromadb
+pymupdf
+sentence-transformers
+huggingface-hub
+tiktoken
+fastapi
+uvicornc
+requests
+pytesseract
+Pillow
+numpy
